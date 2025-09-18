@@ -7,8 +7,8 @@
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "module": "nodenext",
-    "target": "esnext",
+    "module":"es2022",
+    "target":"esnext",
     "types": [],
     // For nodejs:
     // "lib": ["esnext"],
@@ -38,10 +38,15 @@
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
-    "emitDeclarationOnly":true,
-    "allowImportingTsExtensions": true,
+    // "emitDeclarationOnly":true,
+    // "allowImportingTsExtensions": false,
+    // "allowSyntheticDefaultImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
+    "paths": {
+      "@db/*": ["./src/db/*"],
+      "@libs/*": ["./src/libs/*"]
+    }
   },
   "include": ["src/**/*"]
 }

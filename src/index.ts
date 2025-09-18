@@ -3,10 +3,10 @@ import express, { type Request, type Response } from 'express';
 // import validators
 import { zStudentPostBody, 
     zStudentPutBody, 
-    zStudentDeleteBody } from "./libs/studentValidator.ts"
+    zStudentDeleteBody } from "@libs/studentValidator"
 
 // import database
-import { students, courses } from "./db/db.ts";
+import { students } from '@db/db';
 
 const app = express();
 const port = 3000;
